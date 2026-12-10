@@ -90,8 +90,7 @@ The judge defaults to `google/gemini-3-flash-preview`; put your API key in
 
 ## Citation
 
-Machine-readable paper metadata is available in [`CITATION.cff`](CITATION.cff),
-with the associated paper as the preferred citation.
+The [EMNLP 2026 paper](https://aclanthology.org/2026.emnlp-main.1770/) is the preferred citation in [`CITATION.cff`](CITATION.cff). The [ACL Anthology BibTeX](https://aclanthology.org/2026.emnlp-main.1770.bib) includes the DOI and proceedings pages. The arXiv citation follows for preprint references.
 
 ```bibtex
 @misc{he2026vgibenchprobingvisualintelligence,

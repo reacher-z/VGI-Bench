@@ -31,6 +31,10 @@ process cannot be expressed in a single image ship no `image_gen_prompt/`.
 `vlm_judge.py` looks for task directories under `data/bench_data/`, so keep the
 layout above and no configuration is needed.
 
+## Public snapshot coverage
+
+The paper describes 810 instances. The [public dataset revision](https://huggingface.co/datasets/hexuan21/VGI-Bench/tree/5351ca865489282f059e45487d8b4a0807c61dc5/bench_data) lists 795 input images across all 27 tasks. Unhook Ring has five public inputs per difficulty level at this revision. Each other task has ten. When reporting results, record the dataset commit and the number of instances evaluated.
+
 ## Ground-truth images
 
 The reference answer images (`*_gt.png`) and the solution metadata are **not

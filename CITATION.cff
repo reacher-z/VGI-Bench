@@ -49,8 +49,12 @@ authors:
 - family-names: Zhai
   given-names: ChengXiang
 url: https://github.com/hexuan21/VGI-Bench
+identifiers:
+  - type: doi
+    value: 10.48550/arXiv.2608.19583
+    description: arXiv preprint
 preferred-citation:
-  type: article
+  type: conference-paper
   title: 'VGI-Bench: Probing Visual Intelligence in Video Generation Models'
   authors:
   - family-names: He
@@ -99,7 +103,10 @@ preferred-citation:
     given-names: Jianfeng
   - family-names: Zhai
     given-names: ChengXiang
+  collection-title: Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing
   year: 2026
-  url: https://arxiv.org/abs/2608.19583
-  doi: 10.48550/arXiv.2608.19583
-  journal: arXiv
+  month: 10
+  start: 40335
+  end: 40371
+  url: https://aclanthology.org/2026.emnlp-main.1770/
+  doi: 10.18653/2026.emnlp-main.1770
